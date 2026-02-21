@@ -1,0 +1,8 @@
+#!/bin/bash
+# Copier ce fichier en setup-aws-env.sh et remplir vos credentials
+# Ne jamais committer setup-aws-env.sh !
+# Usage: source setup-aws-env.sh
+
+export AWS_ACCESS_KEY_ID="votre_access_key_id"
+export AWS_SECRET_ACCESS_KEY="votre_secret_access_key"
+export AWS_DEFAULT_REGION="eu-north-1"
