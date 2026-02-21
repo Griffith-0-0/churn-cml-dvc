@@ -15,6 +15,7 @@
 ### DVC local
 ```bash
 # Installer les dépendances
+pip install "pathspec<1.0.0"  # Fix compatibilité DVC / pathspec 1.0+
 pip install -r requirements.txt
 pip install "dvc[s3]==3.63.0"
 
